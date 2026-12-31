@@ -1,8 +1,12 @@
 // All portfolio content lives here — edit this file to personalize your site.
 
+import biteboxImg from './assets/BiteBox.png'
+import shopcartImg from './assets/Shopcart.png'
+import routeImg from './assets/Route.png'
+
 export const profile = {
   name: 'Kundan Chauhan',
-  role: 'Frontend Developer',
+  role: 'Web Developer',
   tagline:
     'I turn creative ideas into beautiful, responsive and user-friendly websites.',
   bio: 'I am a Frontend Developer passionate about crafting modern, responsive and user-friendly web applications. I enjoy turning ideas into clean, interactive experiences using HTML, CSS, JavaScript and modern frameworks like React and Bootstrap. I am constantly learning new technologies and focused on writing maintainable, high-quality code.',
@@ -23,30 +27,33 @@ export const skills = [
 
 export const projects = [
   {
-    title: 'ChaleChalo',
+    title: 'BiteBox - Food Ordering Website',
     description:
-      'A responsive travel booking website built using Bootstrap, featuring destination listings, booking forms and a mobile-friendly layout.',
-    tech: ['HTML', 'CSS', 'Bootstrap', 'JavaScript'],
-    live: 'https://chalochaletravel.vercel.app/',
-    github: '#',
+      'Developed a responsive food ordering website.Implemented food browsing and cart functionality, Created interactive food listing sections.Designed a clean and user-friendly interface.',
+    image: biteboxImg,
+    tech: ['HTML', 'CSS', 'JavaScript'],
+    live: 'https://bitebox-seven-teal.vercel.app/index.html',
+    github: 'https://github.com/chauhankundan1310-a11y/Bitebox.git',
     accent: 'linear-gradient(135deg, #22d3ee, #2563eb)',
   },
   {
     title: 'ShopKart',
     description:
       'An online shopping website inspired by Flipkart, where users can browse products, filter categories and explore detailed product pages.',
+    image: shopcartImg,
     tech: ['React', 'Bootstrap', 'JavaScript'],
     live: 'https://shop-kart-inky.vercel.app/',
-    github: '#',
+    github: 'https://github.com/chauhankundan1310-a11y/ShopKart.git',
     accent: 'linear-gradient(135deg, #e879f9, #9333ea)',
   },
   {
     title: 'RouteFlow',
     description:
       'A courier delivery route planning application designed to organize delivery addresses and assign vehicles efficiently.',
+    image: routeImg,
     tech: ['React', 'JavaScript', 'CSS'],
-    live: '#',
-    github: '#',
+    live: 'https://route-flow-beta.vercel.app/',
+    github: 'https://github.com/chauhankundan1310-a11y/RouteFlow.git',
     accent: 'linear-gradient(135deg, #a78bfa, #4f46e5)',
   },
 ]

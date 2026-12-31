@@ -17,7 +17,17 @@ function Projects() {
                   className="project-thumb"
                   style={{ background: project.accent }}
                 >
-                  <span className="project-thumb-icon">{project.title[0]}</span>
+                  {project.image ? (
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="project-thumb-img"
+                    />
+                  ) : (
+                    <span className="project-thumb-icon">
+                      {project.title[0]}
+                    </span>
+                  )}
                 </div>
                 <div className="project-body">
                   <h3>{project.title}</h3>
